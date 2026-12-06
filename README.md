@@ -1,1 +1,1 @@
-# GloryVer
+# 30glory
